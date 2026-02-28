@@ -17,6 +17,7 @@ import ForgotPassword from "./pages/ForgotPassword";
 import MyDocuments from "./pages/MyDocuments";
 import Settings from "./pages/Settings";
 import NotFound404 from "./pages/NotFound404";
+import Contact from "./pages/Contact";
 
 export default function App() {
   return (
@@ -36,6 +37,7 @@ export default function App() {
         <Route path="/settings" element={<ProtectedRoute><Settings /></ProtectedRoute>} />
         <Route path="/forgot-password" element={<ForgotPassword />} />
         <Route path="*" element={<NotFound404 />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
     </AuthProvider>
     </ThemeProvider>

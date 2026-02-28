@@ -59,7 +59,7 @@ export default function Home() {
             <MuiLink component={RouterLink} to="/pricing" underline="none" sx={{ color: tokens.textMuted, fontSize: "16px" }}>
               Pricing
             </MuiLink>
-            <Button component={RouterLink} to="/login" sx={{ color: tokens.textSecondary, textTransform: "none", fontWeight: 500 }}>
+            <Button component={RouterLink} to="/login" sx={{ ...primaryButtonSx, height: 44, px: 3 }}>
               Login
             </Button>
             <Button component={RouterLink} to="/signup" sx={{ ...primaryButtonSx, height: 44, px: 3 }}>
@@ -197,7 +197,7 @@ export default function Home() {
         <Container maxWidth="lg">
           <Box sx={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 3, alignItems: "center" }}>
             <MuiLink component={RouterLink} to="/" underline="hover" sx={{ color: tokens.textSecondary, fontSize: 14 }}>About</MuiLink>
-            <MuiLink href="#" underline="hover" sx={{ color: tokens.textSecondary, fontSize: 14 }}>Contact</MuiLink>
+            <MuiLink component={RouterLink} to="/contact" underline="hover" sx={{ color: tokens.textSecondary, fontSize: 14 }}>Contact</MuiLink>
             <MuiLink href="#" underline="hover" sx={{ color: tokens.textSecondary, fontSize: 14 }}>Privacy Policy</MuiLink>
             <MuiLink href="#" underline="hover" sx={{ color: tokens.textSecondary, fontSize: 14 }}>Terms</MuiLink>
           </Box>
